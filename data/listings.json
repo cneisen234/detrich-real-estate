@@ -1,0 +1,216 @@
+[
+  {
+    "mls": "201843096", "slug": "4770-salling-ave-lewiston", "street": "4770 Salling Avenue", "city": "Lewiston", "zip": "49756", "county": "Montmorency",
+    "price": 2000000, "kind": "commercial", "acres": 10,
+    "description": "Lewiston, 10+/- acre multi-parcel property features 50,000+/- square feet of modern indoor storage building space, supported by high demand and a repeat clientele for year-round powersports storage. Currently operating as Lewiston Sun N Snow LLC, a locally owned powersports business — includes an additional 5,000+/- sq. ft. retail and repair facility. Fully equipped for used snowmobile, ATV, jet ski, and boat sales, the facility also offers full-service repair capabilities across all four categories. Backed by an established 10-year track record selling new Tahoe pontoons and Suzuki engines, the expansive acreage readily supports continued marine, powersports, or broader commercial expansion. Situated on Co Rd 612, near both East & West Twin Lakes bordering designated local trail routes.",
+    "captions": ["Front of Structure", "", "Aerial View", "Aerial View", "Front of Structure", "Out Building", "Aerial View", "Aerial View", "Aerial View", "Aerial View", "Out Building", "Out Building"]
+  },
+  {
+    "mls": "201837250", "slug": "693-e-kittle-rd-mio", "street": "693 E Kittle Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 1399900, "kind": "commercial", "acres": 40,
+    "description": "Formerly known as “Highland Lumber,” this 40 +/- acre commercial property features a 13,620 sq ft main building with showroom, several offices, an upper-level breakroom with a kitchenette, and a natural gas boiler. The property also includes over 33,000 sq ft of additional warehouse storage, along with gated, paved parking. With a successful history, this property has great potential for a variety of future endeavors.",
+    "captions": ["Front of Structure", "Stable", "", "Front of Structure", "Community Amenities", "Community Amenities", "Back of Structure", "Front of Structure", "Community Amenities", "Garage", "Garage", "Garage"]
+  },
+  {
+    "mls": "201840800", "slug": "2401-pearsall-rd-fairview", "street": "2401 Pearsall Road", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 839900, "kind": "home", "beds": 3, "fullBaths": 2, "halfBaths": 0, "sqft": 3700, "acres": 80, "featured": true,
+    "publicLand": "Bordering federal forest",
+    "description": "80+/- Acres. This 3-bedroom, 2-bath home features an attached garage and a full basement built with “Superior Walls” precast concrete. Constructed in 2015 with efficiency in mind, the home is equipped with a standing-seam metal roof, spray-foam insulation, a closed-loop horizontal geothermal heating and cooling system, and a net-metered 8,000-watt (8 kW) rooftop solar array with a watt-for-watt utility agreement in place. Additional features include a primary suite with a walk-in closet, a rear covered porch, a large pole barn, a fenced garden area with a greenhouse, a vehicle lift, a sauna, and a small pond. Located in a rural setting on a mostly wooded parcel, bordering federal forest just across the county-maintained road.",
+    "captions": ["Aerial View", "Aerial View", "Back of Structure", "Deck", "Deck", "Front of Structure", "Front of Structure", "Garage", "Side of Structure", "Back of Structure", "Dining Area", "Dining Area"]
+  },
+  {
+    "mls": "201842467", "slug": "6039-e-county-road-612-grayling", "street": "6039 E County Road 612", "city": "Grayling", "zip": "49738", "county": "Crawford",
+    "price": 750000, "kind": "commercial",
+    "description": "A true “Mom and Pop” opportunity: Lovells Home Center/Auntie G’s Bakery & Deli. Owner-operated and occupied, this cornerstone hub sits in the heart of Lovells — a trusted staple serving local residents, seasonal visitors, sportsmen, and DIYers. This multi-structure property features a fully stocked retail hardware store alongside an active bakery and deli. Living and operational quarters include a main-level retail space, a 4-bedroom, 1-bath upper-level main residence, a self-contained 1-bedroom guest house, a 3,000+ sq. ft. barn, and a detached two-car garage. A large fenced garden area with built-in irrigation, a custom stone waterfall, and a fish pond complete the scenic grounds. Situated along a premier Northern Michigan recreation corridor just steps from the N Branch Ausable River.",
+    "captions": ["Aerial View", "Front of Structure", "Front of Structure", "Front of Structure", "Side of Structure", "Front of Structure", "Side of Structure", "", "", "", "", ""]
+  },
+  {
+    "mls": "201836077", "slug": "7095-m-72-curran", "street": "7095 M-72", "city": "Curran", "zip": "48728", "county": "Alcona",
+    "price": 550000, "kind": "commercial", "acres": 2,
+    "description": "Offering “The Lunch Box of Curran,” a modern and exceptionally clean restaurant built in 2016/2017. This establishment was designed for owner efficiency, seats 86, and features men’s and women’s bathrooms, walk-in refrigeration and freezer, and a large standby generator. The sale includes all equipment, fixtures, and inventory. The property is being sold on 2+/- acres with a large paved parking lot. Located on the southwest corner of the M-72 & M-65 intersection, with paved access and signage from both highways. The restaurant currently maintains consistently high reviews on Google and is open 7 days a week from 7 AM to 3 PM. Shown by appointment to pre-qualified buyers only.",
+    "captions": ["Back of Structure", "Dining Area", "Front of Structure", "Dining Area", "Dining Area", "Office", "Sun Room", "Dining Area", "Dining Area", "Dining Area", "Kitchen", "Living Room"]
+  },
+  {
+    "mls": "201842506", "slug": "3434-ausable-rd-mio", "street": "3434 Ausable Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 539000, "kind": "waterfront", "beds": 2, "fullBaths": 1, "halfBaths": 0, "sqft": 1100, "acres": 3, "yearBuilt": 2001, "featured": true,
+    "publicLand": "Bordering state land",
+    "water": "360+/- ft on the Au Sable River",
+    "description": "Au Sable River Mainstem frontage. Enjoy over 360+/- ft of high-bank riverfront on 3+/- acres bordering state land. Built in 2001 and recently fully modernized with professional renovations throughout, this home features 2 bedrooms, 1 bathroom, and a loft. It offers large riverside windows, tiled backsplashes, several skylights set in high vaulted ceiling, a cultured stone wall, all-new appliances, and extensive riverside decking. Step down to a deep-water swimming hole equipped with a swim ladder. Located northwest of Mio near the Whirlpool and local trails, on a private drive with gated passcode entry. No zoning/no association.",
+    "captions": ["Back of Structure", "Aerial View", "Back of Structure", "Aerial View", "Aerial View", "Deck", "Deck", "Deck", "Deck", "Deck", "Side of Structure", "Yard"]
+  },
+  {
+    "mls": "201842566", "slug": "177-acres-w-hubbard-lake-trail", "street": "177+/- Acres, W Hubbard Lake Trail", "city": "Hubbard Lake", "zip": "49747", "county": "Alcona",
+    "price": 379900, "kind": "land", "acres": 177,
+    "mapQuery": "W Hubbard Lake Trail, Hubbard Lake, MI 49747", "approxLocation": true,
+    "description": "177+/- acres featuring a rustic “dry” cabin, complete with a classic brick fireplace and an outdoor hand pump (condition unknown). A wide trail system navigates through rolling terrain that was recently selectively timbered. Located in an isolated rural area surrounded by large, established hunting clubs, access is provided via a deeded easement off Hubbard Lake Trail. The property comprises two contiguous parcels being offered together, though the seller may consider splitting them depending on terms.",
+    "captions": ["Out Building", "Map", "Aerial View", "Aerial View", "Out Building", "Out Building", "Out Building", "Living Room", "Dining Area", "Bedroom", "Office", "Bedroom"]
+  },
+  {
+    "mls": "201840262", "slug": "611-s-morenci-ave-mio", "street": "611 S Morenci Avenue", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 375000, "kind": "commercial",
+    "description": "Offered for sale: “Ellie’s 12 Tables,” an owner-operated diner currently serving daily breakfast and lunch specials from 7 a.m. to 2 p.m. This local staple has a fantastic, loyal customer base, and it is not uncommon to see lines forming out the door. The sale is turn-key, showing a strong, positive profit, including, but not limited to, all furniture, fixtures, equipment, tables, chairs, decor, coolers, fryers, freezers, fire suppression, grills, cookware, kitchen utensils, and ventilation systems. This is the first business seen when entering town with prime visibility on high-traffic State Highway M-33 (aka Morenci Ave).",
+    "captions": ["Front of Structure", "", "Front of Structure", "Front of Structure", "Front of Structure", "Front of Structure", "Front of Structure", "Front of Structure", "", "Front of Structure", "Dining Area", "Dining Area"]
+  },
+  {
+    "mls": "201842676", "slug": "701-n-morenci-ave-mio", "street": "701 N Morenci Avenue", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 325000, "kind": "home", "beds": 4, "fullBaths": 2, "halfBaths": 2, "sqft": 2800, "acres": 0.83,
+    "publicLand": "Steps from the Huron National Forest",
+    "description": "Mio — Nestled just steps from the Au Sable River and the Huron National Forest, this large 4-bedroom, 4-bath home shows exceptionally well, featuring numerous recent improvements. The property includes a pole barn, an insulated detached bunkhouse, and a large parking area. Located just north of town along the high-visibility M-33/M-72 corridor in Big Creek Township with no zoning restrictions, it offers multiple possibilities. Offered mostly furnished with most contents included.",
+    "captions": ["Front of Structure", "Aerial View", "Aerial View", "Front of Structure", "Back of Structure", "Front of Structure", "Out Building", "Living Room", "Game Room", "Bedroom", "Sitting Room", "Floor plan"]
+  },
+  {
+    "mls": "201839510", "slug": "521-w-5th-st-mio", "street": "521 W 5th Street", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 325000, "kind": "home", "beds": 4, "fullBaths": 2, "halfBaths": 1, "sqft": 2700, "acres": 0.57, "yearBuilt": 2006,
+    "description": "Well-built and meticulously cared for, this one-owner ranch-style home offers 3/4 bedrooms and 2.5 bathrooms. The open floor plan features maple cabinetry, quartz countertops, a gas fireplace, and ample storage, along with a spacious primary suite complete with a walk-in closet. Exterior highlights include a blacktop driveway, vinyl privacy fencing, and a rear deck with a retractable awning for summer comfort. Equipped with a 5-inch casing well, central air, and natural gas heating, the home is situated in a quiet, “out-of-the-way” spot in town on a combined multi-lot parcel — just moments from the Au Sable River and local amenities.",
+    "captions": ["", "", "", "", "", "", "", "", "", "", "", ""]
+  },
+  {
+    "mls": "201842807", "slug": "1835-yager-ln-mio", "street": "1835 Yager Lane", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 295000, "kind": "land", "acres": 55,
+    "description": "55+/- Acres with Smith Lake Access. Three combined parcels offer a park-like, private setting. Built in 2000, this unfinished home presents a blank canvas ready for your finishes. Includes a detached pole barn with concrete floors. All building materials on-site — including drywall and insulation — are included in the sale. Electricity is run to the structures. A well and septic are present, though unused in recent years and in unknown condition. Features a through-the-woods easement access to the north, while two adjacent southern lots provide both Smith Lake access and year-round private road access. Located north of Mio, near the county fairgrounds and local trails.",
+    "captions": ["Aerial View", "Map", "Aerial View", "Aerial View", "Aerial View", "Aerial View", "Aerial View", "Out Building", "Garage", "Living Room", "Bedroom", "Living Room"]
+  },
+  {
+    "mls": "201835353", "slug": "1420-s-mount-tom-rd-mio", "street": "1420 S Mount Tom Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 295000, "kind": "land", "acres": 25,
+    "description": "25+/- Acres just south of Mio, features a modern 32x56 insulated/finished pole building with a concrete floor, installed water lines for in-floor heating, and 200 amp service. Two water wells are on the parcel but their condition is unknown, in addition to several other structures that are in need of repair but could be worth the effort, including a large block foundation with a walkout, a 32x32 garage, and a 30x56 garage with two built-in “floor pits.” The property is rolling, with a couple of high plateaus with northerly views. A small gravel/sand pit is on the northwest corner of the parcel. Includes frontage on State Highway M-33/South Mt. Tom Road with a developed shared driveway providing access. Big Creek Township, no zoning.",
+    "captions": ["Out Building", "Map", "Out Building", "Garage", "Garage", "Garage", "Garage", "Utility", "", "", "Garage", "Garage"]
+  },
+  {
+    "mls": "201839232", "slug": "1329-s-mount-tom-rd-mio", "street": "1329 S Mount Tom Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 279000, "kind": "commercial", "acres": 2.5,
+    "description": "2,600+/- square foot professional building on 2.5+ acres. Located on high-traffic State Highway M-33 with 330+/- ft of frontage, just south of Mio, the facility has plenty of parking and features several designated offices, multiple conference rooms, a break room, two bathrooms, a dedicated mechanical room, and ample storage closets. The building is equipped with natural gas hot water baseboard heating and overhead air conditioning, a 5-inch casing well for water, and city sewer. The property is currently leased and occupied by the State of Michigan via “MiWORKS,” with a lease agreement in place through June 2028. Shown by appointment only. Proof of funds/pre-qualification is required prior to all showings.",
+    "captions": ["", "", "", "", "", "", "", "", "", "", "", ""]
+  },
+  {
+    "mls": "201840672", "slug": "3129-oaks-rd-fairview", "street": "3129 Oaks Road", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 230000, "kind": "home", "beds": 3, "fullBaths": 2, "halfBaths": 0, "sqft": 2300, "acres": 10,
+    "description": "10 acres in a rural setting just minutes from Fairview. This 1901+/- Country Farmhouse features 3 bedrooms and 2 baths. Highlights include a walk-in pantry, a dining room with a wood stove, a main-level laundry room, and a rebuilt 3-season porch. Additional updates include PEX plumbing, full insulation, an updated well pump/tank, a reverse osmosis and salt water system, a newer septic drain field/tank, updated electrical service, an LP furnace, and a hot water heater. The mostly open parcel includes a circle drive, fruit trees, partial pond frontage, and a newer deck. Outbuildings include a detached 2-car garage with a loft, a garden shed, a barn, a chicken coop with a newer roof, and a “longhouse” in need of repairs.",
+    "captions": ["Side of Structure", "Yard", "Out Building", "Out Building", "Yard", "Laundry", "Kitchen", "", "", "Sun Room", "Sun Room", "Living Room"]
+  },
+  {
+    "mls": "201843733", "slug": "2793-n-m-65-curran", "street": "2793 N M-65", "city": "Curran", "zip": "48728", "county": "Alcona",
+    "price": 219900, "kind": "home", "beds": 3, "fullBaths": 2, "halfBaths": 0, "sqft": 1584, "acres": 2.22, "yearBuilt": 2007,
+    "description": "Curran Area... 3-bedroom, 2-full-bath home features hardwood flooring, a fireplace with a wood-burning insert, and tiled bathrooms. Offering a split floor plan, it includes a large primary bedroom and walk-in closet. Mechanicals include a high-efficiency forced-air furnace, central air conditioning, and a 5-inch casing well. Additional features include a covered front porch, rear decking, and two separate detached pole buildings — including a 32x42 building with a high-clearance overhead door. Located just north of Curran on state highway M-65.",
+    "captions": ["Aerial View", "Back of Structure", "Entrance Foyer", "Living Room", "Living Room", "Dining Area", "Dining Area", "Kitchen", "Laundry", "Dining Area", "", "Bedroom"]
+  },
+  {
+    "mls": "201842212", "slug": "1922-fish-lab-rd-lewiston", "street": "1922 Fish Lab Road", "city": "Lewiston", "zip": "49756", "county": "Montmorency",
+    "price": 194000, "kind": "waterfront", "beds": 3, "fullBaths": 1, "halfBaths": 0, "sqft": 1500, "acres": 3, "yearBuilt": 2001,
+    "publicLand": "Direct access to trails and large tracts of state land",
+    "water": "Frontage on Lil’ Jack Creek",
+    "description": "Lewiston Area. 3-bedroom, 1-bath home situated on 3+ acres with frontage on Lil’ Jack Creek. Built in 2001, this 1,500+/- sq. ft., 1.5-story home features an open floor plan, wood accents, and rear decking. The main level offers a spacious kitchen, living and dining areas, two bedrooms, a full bath, and main-floor laundry. Upstairs offers a third bedroom along with a family room/loft space. Located east of town in a rural location with direct access to trails and large tracts of state land.",
+    "captions": ["Back of Structure", "Back of Structure", "Side of Structure", "Side of Structure", "Garage", "Yard", "Living Room", "Living Room", "Living Room", "Kitchen", "Kitchen", "Kitchen"]
+  },
+  {
+    "mls": "201839252", "slug": "747-n-perry-creek-rd-mio", "street": "747 N Perry Creek Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 189000, "kind": "home", "beds": 1, "fullBaths": 1, "halfBaths": 0, "sqft": 960, "acres": 4,
+    "publicLand": "Close to federal forest land",
+    "description": "4+/- Acres... 1-bedroom, 1-bath home with a loft, full basement, and a detached 30x40 pole building. Features include front, rear, and upper-level decking, a vaulted ceiling, a blacktop driveway, and a 5” casing well. Located northeast of Mio on a county-maintained road. Close to federal forest land. Natural gas is available in the area.",
+    "captions": ["", "", "", "", "", "", "", "", "", "", "", ""]
+  },
+  {
+    "mls": "201843521", "slug": "1583-troyer-rd-fairview", "street": "1583 Troyer Road", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 179900, "kind": "home", "beds": 3, "fullBaths": 2, "halfBaths": 1, "sqft": 2200, "acres": 1.1, "yearBuilt": 1974,
+    "description": "Fairview... 3-bedroom, 2.5-bath chalet with an attached 2-car garage. Features include a front covered porch, a full basement with egress, natural gas heating, and a spacious yard. Located just north of town on a corner parcel within walking distance of schools, in a quiet, no-outlet subdivision on a paved, county-maintained road.",
+    "captions": ["Front of Structure", "Aerial View", "Back of Structure", "Entrance", "Back of Structure", "Back of Structure", "Back of Structure", "Dining Area", "Living Room", "Living Room", "Dining Area", "Kitchen"]
+  },
+  {
+    "mls": "201843734", "slug": "507-e-5th-st-mio", "street": "507 E 5th Street", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 175000, "kind": "home", "beds": 3, "fullBaths": 2, "halfBaths": 0, "sqft": 1134,
+    "description": "Mio... 3-bedroom, 2-bathroom in-town home featuring updates to the siding and windows. The functional split floor plan places two bedrooms and a dual-access full bath with laundry on one side, while the third bedroom is located on the opposite end. Additional features include an on-demand water heater, a high-efficiency natural gas furnace, central air, a concrete patio, city water, and city sewer. Situated on a corner lot along a paved, county-maintained road, the home is being offered fully furnished, although items may be removed based on the offer and/or buyer preference. Direct trail access.",
+    "captions": ["Back of Structure", "Aerial View", "Side of Structure", "Aerial View", "Side of Structure", "Living Room", "Living Room", "Dining Area", "Dining Area", "Kitchen", "Kitchen", "Bathroom"]
+  },
+  {
+    "mls": "201840798", "slug": "1959-chesler-ave-comins", "street": "1959 Chesler Avenue", "city": "Comins", "zip": "48619", "county": "Oscoda",
+    "price": 164900, "kind": "home", "beds": 2, "fullBaths": 1, "halfBaths": 1, "sqft": 1040, "acres": 0.3,
+    "description": "Comins... Clean and comfortable with extensive updates within the last 5 years, including cabinets, countertops, siding, flooring, roofing, and more. Features include two separate heated and insulated detached garages, a 24kW standby generator, a concrete driveway, and a covered porch. This property is turn-key and shows very well. Located on a corner lot, in town, on a paved street. Shed will be removed prior to closing and is not included in sale.",
+    "captions": ["Aerial View", "Front of Structure", "Front of Structure", "Front of Structure", "Side of Structure", "Side of Structure", "Side of Structure", "Garage", "Front of Structure", "Garage", "Living Room", "Dining Area"]
+  },
+  {
+    "mls": "201843747", "slug": "28-n-mount-tom-rd-mio", "street": "28 N Mount Tom Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 159900, "kind": "home", "beds": 2, "fullBaths": 1, "halfBaths": 0, "sqft": 938, "acres": 1.52, "yearBuilt": 1942,
+    "description": "Mio... 2-bedroom, 1-bath cabin/home featuring tongue-and-groove woodwork throughout. Equipped with natural gas forced-air heating, a fireplace with an insert, and a mechanical basement. The property includes both an attached garage and a large, insulated, and heated detached garage. Located north of town on a mostly wooded parcel, tucked in with easement access from M-33 / M-72.",
+    "captions": ["Front of Structure", "Front of Structure", "Front of Structure", "Side of Structure", "", "", "Living Room", "Entrance Foyer", "Living Room", "Living Room", "Kitchen", "Kitchen"]
+  },
+  {
+    "mls": "201843023", "slug": "1465-w-cherry-creek-rd-mio", "street": "1465 W Cherry Creek Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 155000, "kind": "home", "fullBaths": 1, "halfBaths": 0, "sqft": 1100, "acres": 3,
+    "publicLand": "Not far from the national forest",
+    "description": "3+/- Acres... Country, park-like setting with tall hardwoods, “studio” barndominium, with a large room and 1-bath, features a vaulted living room ceiling, hot water gas boiler heating, and a 2-car attached insulated garage, along with an additional pole building and sheds. Located northwest of Mio, not far from the Camp Ten Bridge, national forest, and trails. Offering easy access via a paved, county-maintained road. Big Creek Township/No Zoning.",
+    "captions": ["Aerial View", "Aerial View", "Back of Structure", "Garage", "Garage", "Utility", "Garage", "Hallway", "", "", "Bathroom", "Storage"]
+  },
+  {
+    "mls": "201841421", "slug": "2391-kenneth-rd-mio", "street": "2391 Kenneth Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 149900, "kind": "waterfront", "acres": 1.68,
+    "publicLand": "Bordering state land",
+    "water": "100+ ft on Perry Lake",
+    "description": "100’+ of East Shore Perry Lake frontage. This undeveloped, elevated property offers high-overlook views from two combined parcels totaling 1.68 acres. It features sandy frontage and is mostly wooded with mixed species and mature, towering pines. Electricity is available at the adjacent property. This is the last property at the end of a private road, bordering State land. Close to the boat launch and recreational trails.",
+    "captions": ["View", "Map", "View", "View", "View", "View", "View", "View", "View", "View", "", "View"]
+  },
+  {
+    "mls": "201843587", "slug": "1723-pine-stump-ave-fairview", "street": "1723 Pine Stump Avenue", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 147000, "kind": "home", "beds": 3, "fullBaths": 1, "halfBaths": 1, "sqft": 1056, "acres": 0.7,
+    "description": "Fairview... 3-bedroom, 1-bath home with a steel roof, natural gas heating, and a detached garage. Exterior features include a ramped entrance, a fenced backyard, and a park-like setting. Located just north of town on a paved county-maintained road. Within walking distance to the park and school.",
+    "captions": ["Front of Structure", "Front of Structure", "Front of Structure", "Front of Structure", "Back of Structure", "Yard", "Sitting Room", "Office", "Entrance Foyer", "Kitchen", "Kitchen", "Kitchen"]
+  },
+  {
+    "mls": "201840891", "slug": "4941-f-30-glennie", "street": "4941 F-30", "city": "Glennie", "zip": "48737", "county": "Alcona",
+    "price": 129900, "kind": "home", "beds": 2, "fullBaths": 1, "halfBaths": 0, "sqft": 1800,
+    "description": "Glennie, “in-town” location. Modernized farmhouse, 2 bedroom, 1 bath with covered porch on full mechanical basement. This property shows well, features an updated kitchen and bath, a 5” (cased) well, spray foam insulation, vinyl windows, a high efficiency furnace, 200-amp electrical service, and a large newer storage shed with an overhead door.",
+    "captions": ["Front of Structure", "Front of Structure", "Side of Structure", "Side of Structure", "Side of Structure", "Side of Structure", "Back of Structure", "Deck", "Deck", "Living Room", "Sitting Room", "Living Room"]
+  },
+  {
+    "mls": "201838807", "slug": "723-n-perry-creek-rd-fairview", "street": "723 N Perry Creek Road", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 124900, "kind": "home", "beds": 3, "fullBaths": 1, "halfBaths": 0, "sqft": 770, "acres": 3.91,
+    "publicLand": "Close to federal forest land",
+    "description": "3+ Acres... 3-bedroom, 1-bath, 770+/- sq. ft. home with a detached pole building. This is a tidy and cozy home featuring an updated bathroom, a steel roof, and a high-efficiency natural gas furnace. Located northeast of Mio on a county-maintained road. Close to federal forest land.",
+    "captions": ["", "", "", "", "", "", "", "", "", "", "", ""]
+  },
+  {
+    "mls": "201843750", "slug": "1598-s-camp-10-rd-mio", "street": "1598 S Camp 10 Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 124900, "kind": "land", "acres": 1.2,
+    "publicLand": "Huron National Forest directly across the road",
+    "description": "Ausable River Views... 1+ acre property featuring a garage with a recently installed metal roof and updated 150-amp electrical service including a 50-amp RV hookup. Located in Big Creek Township with no zoning, camping is permitted. The land features high banks on the waterside with a small strip of National Forest before the water’s edge. Graveled driveway from a paved, county-maintained road. Located 1/2+/- mile west of Camp Ten Bridge and the fishing pier. The Huron National Forest directly across the road.",
+    "captions": ["Aerial View", "Map", "Side of Structure", "Aerial View", "Aerial View", "Side of Structure", "Side of Structure", "Garage", "Garage", "Utility", "Utility", ""]
+  },
+  {
+    "mls": "201843806", "slug": "1578-n-abbe-rd-fairview", "street": "1578 N Abbe Road", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 115000, "kind": "home", "beds": 4, "fullBaths": 1, "halfBaths": 1, "sqft": 1982,
+    "description": "Farm-style home in the heart of Fairview. 4 bedrooms, 1.5 baths, with both upper and lower kitchen/dining areas and a recently installed metal roof. Situated on a corner lot with a large yard and detached garage. Walking distance to area amenities. Features natural gas and a 4” steel-cased well.",
+    "captions": ["Front of Structure", "Aerial View", "Front of Structure", "Side of Structure", "Front of Structure", "Side of Structure", "Back of Structure", "Side of Structure", "Sun Room", "Bedroom", "Bedroom", "Bedroom"]
+  },
+  {
+    "mls": "201842911", "slug": "221-morenci-ave-mio", "street": "221 Morenci Avenue", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 90000, "kind": "commercial",
+    "description": "Mio... previously known as “Walkers,” this property consists of three combined parcels in the center of town. It features a standalone restaurant with a dining room and full-service kitchen, vintage bowling lanes with a lounge area, and a separate main street-facing office space — each with independent street and sidewalk access. The upper level includes multiple rooms, complemented by a mostly finished basement. Access via M-33/Morenci Ave street parking and a dedicated rear parking lot. City water and sewer are connected, natural gas is on site, and remaining utilities are currently disconnected. The property is in need of repairs and is being sold in as-is condition.",
+    "captions": ["Front of Structure", "Aerial View", "Front of Structure", "Aerial View", "Front of Structure", "", "Game Room", "Bar", "Entrance", "Kitchen", "Basement", "Storage"]
+  },
+  {
+    "mls": "201843075", "slug": "855-w-cherry-creek-rd-mio", "street": "855 W Cherry Creek Road", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 65000, "kind": "home", "beds": 1, "fullBaths": 1, "halfBaths": 0, "sqft": 380, "acres": 0.67, "featured": true,
+    "description": "Classic red log cabin in a wooded setting. Features recent updates, including newer appliances, updated flooring, and a metal roof. The property includes outbuildings and an outdoor fire pit area. Located north of Mio on a paved, county-maintained road. Sale is to settle an estate; therefore, a seller’s disclosure is not available.",
+    "captions": ["Front of Structure", "Yard", "Yard", "Side of Structure", "Side of Structure", "Yard", "Side of Structure", "Yard", "Out Building", "Out Building", "Bathroom", ""]
+  },
+  {
+    "mls": "201841977", "slug": "109-seaton-dr-mio", "street": "109 Seaton Drive", "city": "Mio", "zip": "48647", "county": "Oscoda",
+    "price": 49900, "kind": "home", "beds": 2, "fullBaths": 1, "halfBaths": 0, "sqft": 624, "acres": 0.5,
+    "description": "Mio area “fixer-upper” — ready for an overhaul. Essential utilities are present, including an on-site natural gas meter, an electrical service panel, a water heater, and a wall heating unit. The well and septic system are in unknown condition. Located on a private drive, just north of town, close to the Au Sable River.",
+    "captions": ["Side of Structure", "Yard", "", "", "", "Kitchen", "", "", "Bedroom", "", "", ""]
+  },
+  {
+    "mls": "201843399", "slug": "16-acres-m-33-atlanta", "street": "16 Acres on M-33", "city": "Atlanta", "zip": "49709", "county": "Montmorency",
+    "price": 49900, "kind": "land", "acres": 16,
+    "publicLand": "Across from trails and state land",
+    "mapQuery": "M-33, Atlanta, MI 49709", "approxLocation": true,
+    "description": "16+/- Acres, mostly flat and wooded with electricity running through the parcel. Features M-33 frontage and sits directly across from trails and state land, just north of the Oscoda/Montmorency county line.",
+    "captions": ["View", "Map", "Map", "View", "View", "View", "View", "View", "View", "View", "View", "Community Amenities"]
+  },
+  {
+    "mls": "201841664", "slug": "rogers-and-m-72-fairview", "street": "Rogers Road & M-72", "city": "Fairview", "zip": "48621", "county": "Oscoda",
+    "price": 39900, "kind": "land", "acres": 7,
+    "mapQuery": "Rogers Rd & M-72, Fairview, MI 48621", "approxLocation": true,
+    "description": "Fairview Area... 7+/- acre parcel featuring a small clearing with frontage on both the state highway M-72 and Rogers Road. Rolling terrain with an existing driveway off a paved, county-maintained road. Electric available at the street. Seller will consider land contract terms.",
+    "captions": ["View", "Map", "View", "View", "", "View", "Community Amenities", "View", "Community Amenities", "View", "View", "View"]
+  }
+]

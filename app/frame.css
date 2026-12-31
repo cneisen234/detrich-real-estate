@@ -1,0 +1,170 @@
+/* The header, the phone menu and the footer: arranged the same on every site, so only their arrangement is here. Their
+   look is this business's own, in globals.css. */
+
+@theme {
+  /* Where the header's links stop fitting and the phone menu takes over. */
+  --breakpoint-links: 64rem;
+}
+
+@layer base {
+  [data-wide-only] {
+    @variant max-links {
+      display: none;
+    }
+  }
+
+  [data-phone-only] {
+    @variant links {
+      display: none;
+    }
+  }
+
+  /* What the keyboard moves to never lands under the header. */
+  html {
+    scroll-padding-top: --spacing(24);
+  }
+
+  [data-header] {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    background: var(--background, Canvas);
+  }
+
+  [data-bar] {
+    display: flex;
+    min-height: --spacing(16);
+    align-items: center;
+    justify-content: space-between;
+    gap: --spacing(4);
+    padding-inline: --spacing(4);
+  }
+
+  [data-menu] {
+    display: flex;
+    align-items: center;
+    gap: --spacing(5);
+  }
+
+  [data-menu] a {
+    display: inline-flex;
+    min-height: --spacing(11);
+    align-items: center;
+  }
+
+  :is([data-menu], [data-phone-menu]) [aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+
+  [data-menu-button] {
+    display: inline-flex;
+    width: --spacing(11);
+    height: --spacing(11);
+    flex: none;
+    align-items: center;
+    justify-content: center;
+  }
+
+  [data-menu-button] > span,
+  [data-menu-button] > span::before,
+  [data-menu-button] > span::after {
+    width: --spacing(5.5);
+    height: --spacing(0.5);
+    background: currentColor;
+    transition: transform 200ms, background-color 200ms;
+  }
+
+  [data-menu-button] > span {
+    position: relative;
+  }
+
+  [data-menu-button] > span::before,
+  [data-menu-button] > span::after {
+    position: absolute;
+    left: 0;
+    content: "";
+  }
+
+  [data-menu-button] > span::before {
+    transform: translateY(--spacing(-1.75));
+  }
+
+  [data-menu-button] > span::after {
+    transform: translateY(--spacing(1.75));
+  }
+
+  [data-menu-button="close"] > span {
+    background: transparent;
+  }
+
+  [data-menu-button="close"] > span::before {
+    transform: rotate(45deg);
+  }
+
+  [data-menu-button="close"] > span::after {
+    transform: rotate(-45deg);
+  }
+
+  /* It opens as the three lines, then turns. */
+  @starting-style {
+    [open] [data-menu-button="close"] > span {
+      background: currentColor;
+    }
+
+    [open] [data-menu-button="close"] > span::before {
+      transform: translateY(--spacing(-1.75));
+    }
+
+    [open] [data-menu-button="close"] > span::after {
+      transform: translateY(--spacing(1.75));
+    }
+  }
+
+  [data-phone-menu] {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    overflow-y: auto;
+    background: var(--background, Canvas);
+  }
+
+  [data-phone-links] {
+    position: relative;
+    margin: --spacing(2) --spacing(4) --spacing(6);
+  }
+
+  [data-phone-links] a {
+    display: flex;
+    width: 100%;
+    min-height: --spacing(13);
+    align-items: center;
+  }
+
+  [data-phone-main] {
+    padding: 0 --spacing(4) --spacing(6);
+  }
+
+  [data-footer] {
+    padding: --spacing(8) --spacing(4);
+  }
+
+  [data-columns] {
+    display: grid;
+    gap: --spacing(8);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, --spacing(48)), 1fr));
+  }
+
+  [data-columns] a {
+    display: inline-flex;
+    min-height: --spacing(9);
+    align-items: center;
+  }
+
+  [data-small-print] {
+    display: grid;
+    gap: --spacing(2);
+    margin-top: --spacing(8);
+  }
+}

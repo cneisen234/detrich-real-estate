@@ -1,27 +1,25 @@
 @import "tailwindcss";
+@import "./behavior.css";
+@import "./frame.css";
+@import "./gallery.css";
+@import "./map.css";
 
-/* ===========================================================================
-   Detrich Real Estate — design system.
-   Sources: Michael Thomson's business card (a black pen drawing on cream card
-   stock: a yard sign in the woods) and their logo (black ring, red house,
-   leaping deer, a black hill with a white road through it).
-
-   Ink leads: text, buttons, the drawn line work.
-   The logo's barn red is the one accent, used sparingly: the house on the sign
-   and one emphasized phrase. Never body text, never a slab.
-   Stone is the deeper paper for alternating bands (picked by Chris 2026-11-28).
-   =========================================================================== */
+/* From Michael Thomson's business card, a black pen drawing on cream stock, and their round logo: a red house, a leaping
+   deer, and a black hill with a white road. Ink leads. The logo's red is the one accent: the house, one phrase in a title,
+   and what needs fixing on a form. Stone sets one band off from the next. */
 
 :root {
-  --ink: #191510;   /* warm near-black, the card's pen ink: 16.0:1 on paper */
-  --ink-2: #4a4336; /* secondary text and drawn motifs: 8.6:1 on paper, 7.2:1 on stone */
-  --paper: #f5f0e6; /* the card stock */
-  --stone: #dfddd2; /* offset bands */
-  --rule: #c9c6b8;  /* hairlines */
-  --red: #840507;   /* the house in their logo, measured off the file: 9.2:1 on paper */
+  --ink: #191510; /* the card's pen: 16.0:1 on paper */
+  --ink-2: #4a4336; /* quieter words, and what's drawn: 8.6:1 on paper, 7.2:1 on stone */
+  --paper: #f5f0e6; /* the card's stock */
+  --stone: #dfddd2; /* the bands between */
+  --rule: #c9c6b8; /* thin lines */
+  --red: #840507; /* the house in their logo: 9.2:1 on paper */
+  --lit: #6fbf73; /* the lamp on the sign while they're open, on ink */
+  --lit-deep: #2f7d32; /* the same lamp, on paper */
+  --focus: var(--red);
 
-  /* Kindling theme contract (docs/site-conventions.md §1), kept so a later
-     Pilot Light hookup reads the site's look without changes. */
+  /* The names Pilot Light reads. */
   --background: var(--paper);
   --foreground: var(--ink);
   --surface: var(--paper);
@@ -29,267 +27,770 @@
   --muted-foreground: var(--ink-2);
   --brand: var(--ink);
   --brand-foreground: var(--paper);
+  --brand-soft: var(--stone);
+  --brand-soft-foreground: var(--ink);
   --font-body: var(--font-nunito-sans);
   --font-heading: var(--font-zilla);
+  --outline: var(--ink);
+  --outline-width: 1.5px;
   --radius: 16px;
   --radius-field: 12px;
   --radius-button: 12px;
   --shadow: none;
   --shadow-button: none;
-  --brand-soft: var(--stone);
-  --brand-soft-foreground: var(--ink);
+
+  --page: 72.5rem;
+  --gutter: clamp(1.125rem, 4vw, 1.75rem);
+  --line: var(--outline-width) solid var(--outline);
+  --thin: var(--outline-width) solid var(--rule);
+  --lifted: 0 18px 40px -18px color-mix(in srgb, var(--ink) 45%, transparent);
 }
 
 @theme inline {
-  --color-ink: var(--ink);
-  --color-ink-2: var(--ink-2);
-  --color-paper: var(--paper);
-  --color-stone: var(--stone);
-  --color-rule: var(--rule);
   --color-red: var(--red);
   --font-display: var(--font-zilla);
-  --font-hand: var(--font-caveat);
-  --font-body: var(--font-nunito-sans);
+  --radius-field: var(--radius-field);
 }
 
-/* Tailwind v4 drops the pointer cursor; put it back on everything clickable. */
-a,
-button:not(:disabled),
-[role="button"],
-summary,
-label[for],
-select {
-  cursor: pointer;
-}
-
-html {
-  -webkit-text-size-adjust: 100%;
-  scroll-behavior: smooth;
-}
-
-body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--font-nunito-sans), ui-sans-serif, system-ui, sans-serif;
-  font-size: 17px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Paper tooth: a faint grain over the page, like the card stock. Decoration
-   only; it never changes contrast enough to matter. */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 60;
-  pointer-events: none;
-  opacity: 0.5;
-  mix-blend-mode: multiply;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
-:focus-visible {
-  outline: 2px solid var(--red);
-  outline-offset: 3px;
-  border-radius: 6px;
-}
-
-/* iOS zooms into inputs under 16px. */
-input,
-select,
-textarea {
-  font-size: max(16px, 1rem);
-}
-
-/* Component classes live in Tailwind's components layer, so utility classes
-   (hidden, text-*, etc.) can still override them where a page needs to. */
-@layer components {
-/* ---- Layout ---- */
-.wrap {
-  width: 100%;
-  max-width: 1160px;
-  margin-inline: auto;
-  padding-inline: 28px;
-}
-@media (max-width: 640px) {
-  .wrap {
-    padding-inline: 18px;
-  }
-}
-
-/* ---- Type ---- */
-/* Display: Zilla Slab, printed like the lettering on their sign. Large and tight. */
-.display {
-  font-family: var(--font-zilla), Georgia, serif;
-  font-weight: 700;
-  line-height: 1.02;
-  letter-spacing: -0.012em;
-}
-/* Hand-lettered accent: once or twice a page. */
-.hand {
-  font-family: var(--font-caveat), cursive;
-  font-weight: 700;
-  line-height: 1.1;
-}
-/* Small letter-spaced labels: the only place caps are used. */
-.label {
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.17em;
-  text-transform: uppercase;
-  color: var(--ink-2);
-}
-
-/* ---- Buttons: ink, like the sign ---- */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  min-height: 50px;
-  padding: 0 24px;
-  border: 1.6px solid var(--ink);
-  border-radius: 12px;
-  font-weight: 800;
-  font-size: 15px;
-  letter-spacing: 0.01em;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: transform 0.14s ease, background-color 0.2s, color 0.2s;
-}
-.btn-ink {
-  background: var(--ink);
-  color: var(--paper);
-}
-.btn-ink:hover {
-  transform: translateY(-2px);
-}
-.btn-outline {
-  background: transparent;
-  color: var(--ink);
-}
-.btn-outline:hover {
-  background: color-mix(in srgb, var(--ink) 7%, transparent);
-}
-.btn-sm {
-  min-height: 42px;
-  padding: 0 16px;
-  font-size: 14px;
-  border-radius: 10px;
-}
-/* On the ink band, buttons flip to paper. */
-.on-ink .btn-ink {
-  background: var(--paper);
-  color: var(--ink);
-  border-color: var(--paper);
-}
-.on-ink .btn-outline {
-  color: var(--paper);
-  border-color: var(--paper);
-}
-
-/* ---- Surfaces ---- */
-.band-stone {
-  background: var(--stone);
-  border-block: 1px solid var(--rule);
-}
-.card {
-  background: var(--paper);
-  border: 1.5px solid var(--rule);
-  border-radius: 16px;
-  overflow: hidden;
-}
-/* Filter chips: outlined in ink, filled in ink when chosen. */
-.chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 42px;
-  padding: 0 16px;
-  border: 1.6px solid var(--ink);
-  border-radius: 9999px;
-  background: var(--paper);
-  color: var(--ink);
-  font-weight: 700;
-  font-size: 14px;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background-color 0.15s, color 0.15s;
-}
-.chip:hover {
-  background: color-mix(in srgb, var(--ink) 7%, var(--paper));
-}
-.chip[aria-current="true"] {
-  background: var(--ink);
-  color: var(--paper);
-}
-.chip .count {
-  font-weight: 600;
-  opacity: 0.65;
-}
-/* Dropdowns (the phone filters): ink outline like the chips, an ink chevron,
-   16px text so iOS doesn't zoom in. */
-.select {
-  appearance: none;
-  width: 100%;
-  min-height: 46px;
-  padding: 0 38px 0 14px;
-  border: 1.6px solid var(--ink);
-  border-radius: 12px;
-  background: var(--paper)
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23191510' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
-    no-repeat right 14px center / 12px 8px;
-  color: var(--ink);
-  font-size: 16px;
-  font-weight: 700;
-}
-/* Text fields: paper with a hairline that turns ink on focus. */
-.field {
-  width: 100%;
-  min-height: 48px;
-  padding: 10px 14px;
-  border: 1.5px solid var(--rule);
-  border-radius: 12px;
-  background: var(--paper);
-  color: var(--ink);
-  font-size: 16px;
-  transition: border-color 0.15s;
-}
-.field:focus {
-  outline: none;
-  border-color: var(--ink);
-}
-textarea.field {
-  min-height: 110px;
-  resize: vertical;
-}
-/* The yard-sign rider: a small ink plate that hangs under a sign. */
-.rider {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--ink);
-  color: var(--paper);
-  border-radius: 7px;
-  padding: 6px 12px;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  line-height: 1.2;
-}
-}
-
-@media (prefers-reduced-motion: reduce) {
+@layer base {
   html {
-    scroll-behavior: auto;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
   }
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font: 400 1.0625rem/1.6 var(--font-body), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    min-height: 100dvh;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  /* The card stock's tooth, faint over the whole page. */
+  body::before {
+    position: fixed;
+    z-index: 60;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    content: "";
+    inset: 0;
+    mix-blend-mode: multiply;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading), serif;
+    font-weight: 700;
+    letter-spacing: -0.012em;
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2.75rem, 1.9rem + 3.4vw, 4.5rem);
+  }
+
+  h2 {
+    font-size: clamp(2.25rem, 1.95rem + 1.3vw, 3rem);
+  }
+
+  h3 {
+    font-size: 1.625rem;
+  }
+
+  /* The one phrase in red. It stays together. */
+  h1 em {
+    color: var(--red);
+    font-style: normal;
+    white-space: nowrap;
+  }
+
+  b {
+    font-weight: 700;
+  }
+
+  :focus-visible {
+    border-radius: 6px;
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  [data-skip]:focus {
+    margin: 0.75rem;
+    padding: 0.75rem 1.25rem;
+    background: var(--brand);
+    color: var(--brand-foreground);
+    font-weight: 800;
+  }
+
+  [data-header] {
+    z-index: 50;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  [data-bar] {
+    min-height: 4.75rem;
+    padding-inline: max(var(--gutter), calc((100% - var(--page)) / 2 + var(--gutter)));
+  }
+
+  [data-menu] {
+    gap: 2rem;
+  }
+
+  [data-menu] a {
+    font-size: 0.9375rem;
+    font-weight: 700;
+  }
+
+  [data-menu] a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+
+  [data-menu] [aria-current="page"] {
+    text-decoration-thickness: 2px;
+  }
+
+  [data-menu-button] {
+    border: var(--line);
+    border-radius: var(--radius-button);
+  }
+
+  [data-menu-button="close"] {
+    background: var(--brand);
+    color: var(--brand-foreground);
+  }
+
+  [data-phone-links],
+  [data-phone-main] {
+    margin-inline: var(--gutter);
+    padding-inline: 0;
+  }
+
+  [data-phone-links] a {
+    min-height: 3.75rem;
+    font: 700 2.375rem/1.02 var(--font-heading);
+  }
+
+  [data-phone-menu] [data-phone-links] [aria-current="page"] {
+    color: var(--red);
+    text-decoration-thickness: 2px;
+  }
+
+  [data-phone-main] address {
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    color: var(--ink-2);
+  }
+
+  [data-footer] {
+    padding: 0;
+  }
+
+  [data-columns] > a {
+    align-self: start;
+  }
+
+  [data-footer] a:hover {
+    text-decoration: underline;
+  }
+
+  [data-small-print] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 0;
+    padding-block: 1rem;
+    border-top: 1px solid var(--rule-here);
+    font-size: 0.875rem;
+    gap: 0 1.5rem;
+  }
+
+  [data-small-print] a {
+    display: inline-flex;
+    min-height: 1.5rem;
+    align-items: center;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  label {
+    display: block;
+    font-weight: 700;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    min-height: 3rem;
+    margin-top: 0.375rem;
+    padding: 0.5rem 0.875rem;
+    border: var(--line);
+    border-radius: var(--radius-field);
+    appearance: none;
+    background: var(--surface);
+  }
+
+  textarea {
+    min-height: 7rem;
+  }
+
+  select {
+    padding-right: 2.375rem;
+    background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23191510' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 0.875rem center / 0.75rem 0.5rem;
+    font-weight: 700;
+    text-overflow: ellipsis;
+  }
+
+  [data-problem] {
+    margin-block: 0.25rem 0.625rem;
+    font-size: 0.9375rem;
+  }
+
+  /* What's wrong has a sign too, so it's never only a color. */
+  [data-problem]:not(:empty) {
+    display: flex;
+    align-items: baseline;
+    color: var(--red);
+    font-weight: 700;
+    gap: 0.5rem;
+  }
+
+  [data-problem]:not(:empty)::before {
+    width: 1.25rem;
+    flex: none;
+    border-radius: 50%;
+    background: var(--red);
+    color: var(--paper);
+    content: "!";
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    text-align: center;
+  }
+
+  [data-open-status] {
+    margin-bottom: 0.5rem;
+    color: var(--ink-2);
+  }
+
+  [data-open-status] b {
+    color: var(--ink);
+  }
+
+  /* The lamp: lit while they're open. */
+  [data-open]::before {
+    display: inline-block;
+    width: 0.5rem;
+    height: 0.5rem;
+    flex: none;
+    margin-right: 0.5rem;
+    border-radius: 50%;
+    background: var(--ink-2);
+    content: "";
+    vertical-align: 0.1em;
+  }
+
+  [data-open="true"]::before {
+    background: var(--lit-deep);
+  }
+
+  /* The gallery: the red house from their logo stands on the frame. */
+  [data-mark] {
+    --mark: 2.75rem;
+    padding: 0 0.5rem;
+    transform: translate(-50%, -78%);
+  }
+
+  [data-photo-window] {
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--stone);
+  }
+
+  [data-photo-frame]:has([data-zoom]:focus-visible) {
+    border-radius: var(--radius);
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  [data-arrow] {
+    border: var(--line);
+    border-radius: 50%;
+    background: var(--paper);
+  }
+
+  [data-arrow]:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  /* On paper, so its ring shows on any photo. */
+  [data-arrow]:focus-visible {
+    border-radius: 50%;
+    box-shadow: 0 0 0 9px var(--paper);
+  }
+
+  [data-arrow="back"] {
+    left: 0.75rem;
+  }
+
+  [data-arrow="on"] {
+    right: 0.75rem;
+  }
+
+  [data-gallery] > [aria-live] {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 0.625rem;
+    font-weight: 700;
+  }
+
+  [data-gallery] > [aria-live] span {
+    margin-left: auto;
+    color: var(--ink-2);
+  }
+
+  [data-small-photos] button {
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    opacity: 0.75;
+    transition: opacity 150ms;
+  }
+
+  [data-small-photos] button:is(:hover, [aria-pressed="true"]) {
+    opacity: 1;
+  }
+
+  [data-small-photos] button[aria-pressed="true"] {
+    border-color: var(--ink);
+  }
+
+  [data-full] button {
+    padding-inline: 1.25rem;
+  }
+
+  /* One beside another only where every word in them fits. */
+  [data-dropdowns] {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  }
+
+  [data-hill] + .band-stone {
+    border-top: 0;
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: var(--page);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .band-stone {
+    border-block: 1px solid var(--rule);
+    background: var(--stone);
+  }
+
+  .band-ink {
+    --focus: var(--paper);
+    --ink-2: color-mix(in srgb, var(--paper) 80%, var(--ink));
+    --rule-here: color-mix(in srgb, var(--paper) 25%, var(--ink));
+
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  /* ---- Words ---- */
+  /* Their hand: once or twice a page. */
+  .hand {
+    font: 700 clamp(1.875rem, 1.7rem + 0.7vw, 2.25rem)/1.1 var(--font-caveat);
+  }
+
+  /* The only place for capitals. */
+  .label {
+    color: var(--ink-2);
+    font: 800 0.75rem/1.6 var(--font-body);
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+  }
+
+  h2.label {
+    margin-bottom: 0.5rem;
+  }
+
+  .lead {
+    max-width: 36rem;
+    text-wrap: pretty;
+    color: var(--ink-2);
+    font-size: 1.1875rem;
+  }
+
+  .quiet {
+    color: var(--ink-2);
+  }
+
+  .small {
+    color: var(--ink-2);
+    font-size: 0.9375rem;
+  }
+
+  .side-title,
+  .price,
+  .price-large {
+    font-family: var(--font-heading), serif;
+    font-weight: 700;
+    letter-spacing: -0.012em;
+    line-height: 1.05;
+  }
+
+  .side-title,
+  .price {
+    font-size: 1.75rem;
+  }
+
+  .price-large {
+    font-size: clamp(2.5rem, 2rem + 1.8vw, 3.25rem);
+  }
+
+  .link {
+    display: inline-flex;
+    min-height: 1.75rem;
+    align-items: center;
+    color: var(--foreground);
+    font-weight: 700;
+    text-underline-offset: 0.25em;
+  }
+
+  .link:is(:hover, [aria-current="true"]) {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  /* ---- Buttons ---- */
+  .btn {
+    display: inline-flex;
+    min-height: 3.125rem;
+    align-items: center;
+    justify-content: center;
+    padding-inline: 1.5rem;
+    border: var(--line);
+    border-radius: var(--radius-button);
+    background: var(--brand);
+    color: var(--brand-foreground);
+    font-size: 0.9375rem;
+    font-weight: 800;
+    transition: background-color 150ms, color 150ms;
+  }
+
+  .btn-line,
+  .btn:hover {
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .btn-line:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .btn-small {
+    min-height: 2.75rem;
+    padding-inline: 1rem;
+  }
+
+  @media (width < 40rem) {
+    .btn[type="submit"] {
+      width: 100%;
+    }
+  }
+
+  .btn[aria-disabled="true"] {
+    opacity: 0.7;
+  }
+
+  .band-ink .btn {
+    border-color: var(--paper);
+  }
+
+  .band-ink :is(.btn:not(.btn-line), .btn-line:hover) {
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .band-ink :is(.btn-line, .btn:not(.btn-line):hover) {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .chip {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    padding-inline: 1rem;
+    border: var(--line);
+    border-radius: 9999px;
+    background: var(--paper);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    gap: 0.5rem;
+    transition: background-color 150ms, color 150ms;
+  }
+
+  .chip:hover {
+    background: var(--stone);
+  }
+
+  .chip[aria-current="true"] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .chip span {
+    font-weight: 400;
+  }
+
+  /* ---- Pieces ---- */
+  .card {
+    position: relative;
+    overflow: hidden;
+    border: var(--thin);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+
+  .card-link {
+    transition: border-color 150ms;
+  }
+
+  .card-link:hover {
+    border-color: var(--ink);
+  }
+
+  .photo-tile {
+    color: var(--paper);
+  }
+
+  /* So the words read on any photo. It's as tall as they are, however small the tile. */
+  .photo-tile [data-picture]::after {
+    position: absolute;
+    background: linear-gradient(to top, color-mix(in srgb, var(--ink) 85%, transparent), color-mix(in srgb, var(--ink) 70%, transparent) 5rem, transparent 8rem);
+    content: "";
+    inset: 0;
+  }
+
+  .price-tile {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.25rem;
+    border: var(--line);
+    border-radius: var(--radius);
+    gap: 1.5rem;
+    transition: background-color 150ms, color 150ms;
+  }
+
+  .price-tile:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  /* A real photo in its mat. */
+  .matted {
+    overflow: hidden;
+    border: 8px solid var(--paper);
+    border-radius: var(--radius);
+    box-shadow: 0 0 0 1px var(--rule), var(--lifted);
+  }
+
+  .business-card {
+    padding: 0.625rem;
+    border: var(--thin);
+    border-radius: 10px;
+    background: var(--paper);
+    box-shadow: var(--lifted);
+  }
+
+  .business-card > * {
+    padding: 1.5rem;
+    border: 1px solid var(--ink);
+    border-radius: 6px;
+  }
+
+  .rows > * + *,
+  .rows {
+    border-top: 1px solid var(--rule-here, var(--rule));
+  }
+
+  .rows > :last-child {
+    border-bottom: 1px solid var(--rule-here, var(--rule));
+  }
+
+  .rows dt {
+    color: var(--ink-2);
+  }
+
+  .rows dd {
+    font-weight: 700;
+  }
+
+  .ruled {
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule-here, var(--rule));
+  }
+
+  .logo {
+    width: auto;
+    height: 3.75rem;
+  }
+
+  [data-footer] .logo {
+    height: 5.25rem;
+  }
+
+  .mark {
+    width: var(--mark);
+    height: auto;
+    flex: none;
+    color: var(--red);
+  }
+
+  /* The plate that hangs under a yard sign. */
+  .rider {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.375rem 0.75rem;
+    border-radius: 7px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .rider[data-open]::before {
+    background: var(--rule);
+  }
+
+  .rider[data-open="true"]::before {
+    background: var(--lit);
+  }
+
+  /* ---- The listings map: pen on paper, with the logo's red house on each town ---- */
+  [data-map] {
+    --map-mark: 26px;
+    --mark: var(--map-mark);
+  }
+  [data-line] {
+    vector-effect: non-scaling-stroke;
+  }
+  [data-line="water"] {
+    fill: var(--ink-2);
+    stroke: none;
+  }
+  [data-line="rivers"] {
+    stroke: var(--ink-2);
+    stroke-width: 3px;
+  }
+  [data-line="highways"] {
+    stroke: var(--rule);
+    stroke-width: 2px;
+  }
+  [data-line="counties"] {
+    stroke: var(--ink-2);
+    stroke-dasharray: 6 6;
+    stroke-width: 1.2px;
+  }
+  [data-kind="county"] {
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  [data-kind="water"] {
+    font-family: var(--font-caveat);
+    font-size: 23px;
+    font-weight: 700;
+  }
+  .map-town {
+    gap: 3px;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1;
+    text-decoration: none;
+  }
+  .map-town b {
+    font-weight: inherit;
+  }
+  .map-town span {
+    padding: 6px 9px;
+    border: var(--line);
+    border-radius: 7px;
+    background: var(--paper);
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .map-town:hover span {
+    background: var(--stone);
+  }
+  .map-town[aria-current="true"] span {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  @media (max-width: 640px) {
+    [data-map] {
+      --map-mark: 18px;
+    }
+    [data-kind="county"] {
+      display: none;
+    }
+    [data-kind="water"] {
+      font-size: 17px;
+    }
+    .map-town {
+      font-size: 12px;
+    }
+    /* Nine names fit here only without the plate's edge. The Town filter below has the counts. */
+    .map-town span {
+      padding: 2px 3px;
+      border: 0;
+      border-radius: 4px;
+    }
+    .map-town b {
+      display: none;
+    }
+  }
+  /* The river keeps its line, but there's no room for its name. */
+  @media (max-width: 400px) {
+    [data-kind="water"] {
+      display: none;
+    }
+  }
+  @media (max-width: 350px) {
+    .map-town {
+      font-size: 11px;
+    }
   }
 }

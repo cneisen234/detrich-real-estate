@@ -1,44 +1,42 @@
 import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
 import { Caveat, Nunito_Sans, Zilla_Slab } from "next/font/google";
-import Footer from "@/components/Footer";
-import Navigation from "@/components/Navigation";
-import SvgDefs from "@/components/SvgDefs";
-import { detrich } from "@/lib/detrich";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
+import { SiteWide } from "@/components/site-wide";
+import { SvgDefs } from "@/components/svg-defs";
+import { business } from "@/lib/detrich-real-estate";
 import "./globals.css";
 
-// Display + headings: a printed slab, like the lettering on their sign (Chris, 2026-11-28).
 const zilla = Zilla_Slab({ variable: "--font-zilla", subsets: ["latin"], weight: ["600", "700"] });
-// Shared body font.
-const nunitoSans = Nunito_Sans({ variable: "--font-nunito-sans", subsets: ["latin"], weight: ["400", "600", "700", "800"] });
-// Hand-lettered accent, used once or twice a page.
-const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"], weight: ["700"] });
+const nunitoSans = Nunito_Sans({ variable: "--font-nunito-sans", subsets: ["latin"] });
+const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"], weight: "700" });
+
+/** Made again once a day, so the footer's year is right on January 1. Next reads only a plain number here. */
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(detrich.siteUrl),
-  title: { default: `${detrich.name} | Mio, Michigan`, template: `%s · ${detrich.name}` },
-  description: "Homes, cabins, land and businesses for sale around Mio, Michigan, from the Detrich Real Estate office on Morenci Avenue.",
-  // Short name for home-screen shortcuts and new-tab tiles.
-  applicationName: detrich.name,
-  appleWebApp: { title: detrich.name },
-  openGraph: { siteName: detrich.name, type: "website", locale: "en_US" },
-  // Phone numbers and addresses are already links where they should be.
-  formatDetection: { email: false, address: false, telephone: false },
+  metadataBase: new URL(business.url),
+  title: { default: `${business.name} | Mio, Michigan`, template: `%s | ${business.name}` },
+  description: business.description,
+  applicationName: business.name,
+  appleWebApp: { title: business.name },
+  openGraph: { siteName: business.name, type: "website", locale: "en_US" },
+  formatDetection: { telephone: false, email: false, address: false, date: false, url: false },
 };
 
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  themeColor: "#191510", // ink, the header and footer color
-};
+/** Their ink, as in globals.css. */
+export const viewport: Viewport = { themeColor: "#191510" };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${zilla.variable} ${nunitoSans.variable} ${caveat.variable}`}>
-      <body className="flex min-h-screen flex-col">
+      <body>
         <SvgDefs />
-        <Navigation />
-        <main className="flex-1">{children}</main>
+        <Header />
+        {children}
         <Footer />
+        <SiteWide />
       </body>
     </html>
   );

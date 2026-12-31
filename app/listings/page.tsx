@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import HillBand from "@/components/HillBand";
-import ListingsBrowser from "@/components/ListingsBrowser";
-import ListingsView from "@/components/ListingsView";
-import { DEFAULT_FILTERS, allListings, summarize } from "@/lib/listings";
+import { HillBand } from "@/components/hill-band";
+import { ListingsBrowser } from "@/components/listings-browser";
+import { ListingsView } from "@/components/listings-view";
+import { Page } from "@/components/page";
+import { Section } from "@/components/section";
+import { PageTitle } from "@/components/title";
+import { LISTINGS, summaryOf } from "@/data/listings";
 
 export const metadata: Metadata = {
   title: "Listings",
@@ -11,29 +14,20 @@ export const metadata: Metadata = {
 };
 
 export default function ListingsPage() {
-  const listings = allListings.map(summarize);
-
+  const listings = LISTINGS.map(summaryOf);
   return (
-    <>
-      <section className="wrap pb-10 pt-12 md:pt-16">
-        <p className="label">Listings</p>
-        <h1 className="display mt-2 text-[44px] sm:text-[56px] lg:text-[68px]">
-          Homes, land &amp; businesses <span className="text-red">for sale.</span>
-        </h1>
-        <p className="mt-4 max-w-[34rem] text-[19px] text-ink-2">
-          All {listings.length} of our active listings.
-        </p>
-      </section>
-
+    <Page>
+      <div className="wrap pt-12 pb-10 md:pt-16">
+        <PageTitle>
+          Homes, land &amp; businesses <em>for sale.</em>
+        </PageTitle>
+      </div>
       <HillBand />
-
-      <section className="band-stone border-t-0 py-12 md:py-16">
-        <div className="wrap">
-          <Suspense fallback={<ListingsView listings={listings} filters={DEFAULT_FILTERS} />}>
-            <ListingsBrowser listings={listings} />
-          </Suspense>
-        </div>
-      </section>
-    </>
+      <Section tone="stone">
+        <Suspense fallback={<ListingsView listings={listings} filters={{}} />}>
+          <ListingsBrowser listings={listings} />
+        </Suspense>
+      </Section>
+    </Page>
   );
 }

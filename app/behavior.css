@@ -1,0 +1,78 @@
+/* What the parts do, never how they look or where they stand. That belongs in globals.css. */
+
+@layer base {
+  :where(a, button, select, summary, label[for]) {
+    cursor: pointer;
+  }
+
+  :where([aria-disabled="true"]) {
+    cursor: default;
+  }
+
+  /* An iPhone zooms into a box with smaller letters. */
+  :where(input, select, textarea) {
+    font-size: max(16px, 1em);
+  }
+
+  /* A long word or address never makes a phone scroll sideways. */
+  body {
+    overflow-wrap: anywhere;
+  }
+
+  /* The page took someone there, not the keyboard. */
+  [tabindex="-1"]:focus {
+    outline: none;
+  }
+
+  /* The page behind an open window stays still. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  /* Out of sight until the keyboard reaches it. */
+  [data-skip] {
+    position: absolute;
+    z-index: 1;
+  }
+
+  [data-skip]:not(:focus) {
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* The line is always there, so what appears on it never pushes away what's under it. */
+  [data-problem],
+  [data-open-status] {
+    min-height: 1lh;
+  }
+
+  /* Cropped, never stretched. */
+  [data-picture] {
+    position: relative;
+    overflow: hidden;
+  }
+
+  [data-picture] > img {
+    object-fit: cover;
+  }
+}
+
+/* Google asks for its notice instead, which the footer has. */
+.grecaptcha-badge {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

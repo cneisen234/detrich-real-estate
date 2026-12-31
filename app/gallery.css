@@ -1,0 +1,121 @@
+/* The photo gallery: it works the same on every site, so only its arrangement is here. Its look is this business's own,
+   in globals.css: the frame, the arrows, the dots, the names, and their mark on top. */
+
+@layer base {
+  [data-photo-frame] {
+    position: relative;
+  }
+
+  /* Their mark, on the middle of the frame's top edge. */
+  [data-mark] {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  [data-photo-window] {
+    overflow: hidden;
+  }
+
+  [data-photo-row] {
+    display: flex;
+    transition: transform 500ms ease-out;
+  }
+
+  [data-photo-row] > * {
+    min-width: 100%;
+  }
+
+  [data-zoom] {
+    display: block;
+    width: 100%;
+    cursor: zoom-in;
+  }
+
+  /* The window crops the photo's ring, so the frame wears it. */
+  [data-photo-frame] [data-zoom]:focus-visible {
+    outline: none;
+  }
+
+  [data-photo-frame]:has([data-zoom]:focus-visible) {
+    outline: auto;
+  }
+
+  [data-arrow] {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    display: flex;
+    width: --spacing(11);
+    height: --spacing(11);
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-50%);
+  }
+
+  [data-arrow="back"] {
+    left: 0;
+  }
+
+  [data-arrow="on"] {
+    right: 0;
+  }
+
+  [data-arrow]::before {
+    width: 0.6em;
+    height: 0.6em;
+    border-top: --spacing(0.5) solid currentColor;
+    border-right: --spacing(0.5) solid currentColor;
+    content: "";
+    transform: rotate(45deg);
+  }
+
+  [data-arrow="back"]::before {
+    transform: rotate(-135deg);
+  }
+
+  [data-small-photos] {
+    display: grid;
+    gap: --spacing(2);
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  [data-small-photos] button {
+    display: block;
+    width: 100%;
+  }
+
+  [data-full] {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    padding: max(--spacing(4), env(safe-area-inset-top)) --spacing(4) max(--spacing(4), env(safe-area-inset-bottom));
+    background: var(--background, Canvas);
+    cursor: zoom-out;
+  }
+
+  [data-full][open] {
+    display: grid;
+    align-items: center;
+    grid-template-rows: auto minmax(0, 1fr);
+    justify-items: center;
+  }
+
+  [data-full] button {
+    min-width: --spacing(11);
+    min-height: --spacing(11);
+    justify-self: end;
+  }
+
+  /* Its own size and never larger than the screen, so a press beside it isn't a press on it. */
+  [data-full] img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    cursor: default;
+  }
+}

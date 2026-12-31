@@ -1,0 +1,68 @@
+/* The drawn map: where its places and names stand is the same on every site. Its look is this business's own, in
+   globals.css: the lines, the water, the names, and the mark on each place. */
+
+@layer base {
+  [data-map] {
+    position: relative;
+  }
+
+  [data-map] > svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  [data-line] {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  [data-map] > p,
+  [data-map] li {
+    position: absolute;
+    top: var(--y);
+    left: var(--x);
+    white-space: nowrap;
+  }
+
+  [data-map] > p {
+    transform: translate(-50%, -50%);
+  }
+
+  /* The mark stands on the spot itself, and the name beside it. --map-mark is the mark's size. */
+  [data-map] li {
+    transform: translate(calc(var(--map-mark, 1rem) / -2), -50%);
+  }
+
+  [data-map] li > * {
+    display: flex;
+    min-height: --spacing(6);
+    align-items: center;
+  }
+
+  [data-map] li[data-side="left"] {
+    transform: translate(calc(var(--map-mark, 1rem) / 2 - 100%), -50%);
+  }
+
+  [data-map] li[data-side="left"] > * {
+    flex-direction: row-reverse;
+  }
+
+  [data-map] li[data-side="above"] {
+    transform: translate(-50%, calc(var(--map-mark, 1rem) / 2 - 100%));
+  }
+
+  [data-map] li[data-side="above"] > * {
+    flex-direction: column-reverse;
+  }
+
+  [data-map] li[data-side="below"] {
+    transform: translate(-50%, calc(var(--map-mark, 1rem) / -2));
+  }
+
+  [data-map] li[data-side="below"] > * {
+    flex-direction: column;
+  }
+}
